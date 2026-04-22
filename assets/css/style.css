@@ -1,0 +1,91 @@
+:root {
+    --dark-color: #19283f;
+}
+
+.navbar {
+    background-color: var(--dark-color);
+}
+
+.navbar .navbar-nav .nav-link {
+    color: white;
+    font-size: 1.2rem;
+}
+
+.navbar-brand {
+    font-size: 2rem;
+}
+
+.navbar-toggler {
+    color: white;
+    /* font-size: 25px; */
+    border-color: white;
+}
+
+.carousel-control-prev {
+    left: -70px;
+}
+
+.carousel-control-next {
+    right: -80px;
+}
+
+.row .image {
+    padding: 5px 0;
+    height: 25rem;
+}
+
+.rating-stars {
+    color: rgb(233, 222, 71);
+}
+
+.product-item{
+    max-width: 400px;
+    padding: 10px;
+    margin: auto;
+    margin-bottom: 2rem;
+}
+
+.footer-item {
+    background-color: var(--dark-color);
+    color: #ccc;
+}
+
+.footer-item ul{
+    list-style: square;
+}
+
+a .btn .btn-lg {
+    background-color: var(--dark-color);
+}
+
+
+
+.breadcrumb {
+    background-color: #ccc;
+}
+
+/* .container .contact {
+    width: 60%;
+    padding: 45px;
+    border-radius: 0;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+} */
+
+.row .contact {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.col-md-7{
+    padding: 20px;
+}
+.col-md-5 {
+    background-color: var(--dark-color);
+    padding: 30px;
+}
+
+.b-btn {
+    background-color: var(--dark-color);
+}
